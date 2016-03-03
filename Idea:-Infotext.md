@@ -3,7 +3,7 @@ Each contest that collects different contributions in a single game instance wou
 
 Beside of that any game can benefit from showing textual information.
 
-Tis contest is about how to get and present information in a game. Each contribution should provide information about itself.
+This contest is about how to get and present information in a game. Each contribution should provide information about itself.
 
 The winner can be part of the context framework for future contests.
 
