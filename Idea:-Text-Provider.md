@@ -10,12 +10,12 @@ This contest is about how to get text from an external content file into a game.
 * two blend files (startup-files) with text objects to present the text to the audience
 
 ## General Requirements
-* a complete **installation guide** for an normal BGE user, describing how to install the contribution to a game
-* a complete **usage guide** how to use the contribution within a game
-* a complete description of the input format (how an author enters the text content into the content files)
-* a content file with a sample text (at least: Author's name and a multi-line description)
-* the modified start-up .blend files showing the text from content file
-* description of the concept/design
+* A complete **installation guide** for an normal BGE user, describing how to install the contribution to a game.
+* A complete **usage guide** how to use the contribution within a game.
+* A complete **description of the content format** (how an author enters the text content into the content files).
+* A description of the **concept/design**.
+* A **content file** with a sample text (at least: Author's name and a multi-line description).
+* The modified start-up .blend files showing the text from content file.
 
 ## Extra Features
 * Multilanguage support 
