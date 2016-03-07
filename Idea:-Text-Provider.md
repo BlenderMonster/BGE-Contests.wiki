@@ -1,9 +1,8 @@
 # Background
-Each contest that collects different contributions in a single game instance would benefit from in-game information. This way a player could see a description how created a specific part of the game.
+A game can benefit from presenting textual information.
+An author would benefit from a central content location that holds all texts. This way it is always known where to look for text, where to define and edit it without digging through the all game files.
 
-Beside of that any game can benefit from showing textual information.
-
-This contest is about how to get external text into a game from a central repository. 
+This contest is about how to get text from an external content file into a game. 
 
 # Requirements
 
